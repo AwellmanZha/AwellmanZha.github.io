@@ -1,0 +1,29 @@
+# Editor and OS files
+.DS_Store
+.vscode/
+*.swp
+*.swo
+*~
+
+# Dependencies
+node_modules/
+npm-debug.log*
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Temporary files
+*.tmp
+*.temp
+# Personal notes and instructions
+claude.md
+CLAUDE.md
